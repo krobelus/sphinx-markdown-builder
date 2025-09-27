@@ -16,6 +16,7 @@ def setup(app) -> "sphinx.util.typing.ExtensionMetadata":
     app.add_config_value("markdown_anchor_signatures", False, "html", bool)
     app.add_config_value("markdown_docinfo", False, "html", bool)
     app.add_config_value("markdown_bullet", "*", "html", str)
+    app.add_config_value("markdown_github_flavored", False, "html", bool)
 
     return {
         "version": __version__,
